@@ -88,6 +88,8 @@ This project is a Smart Fitness Mat system that monitors user health parameters 
 
 ## 👨‍💻 Author
 
-Lakshman
+Lakshman Gowda H K
 
 ---
+## 🎥 Demo Video
+[Watch Demo](https://drive.google.com/file/d/1s7Y_9TMO8Ja31QpMdT9q7WyUxPEXUj0l/view?usp=sharing)
